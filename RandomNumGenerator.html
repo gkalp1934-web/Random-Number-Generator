@@ -1,0 +1,20 @@
+<html>
+    <body>
+        <h1> Random Number Generator</h1>
+        <button onclick="generate()"> Generate</button>
+        <p id="output"> </p>
+        <script>
+            function generate()
+            {
+                // Math.random() gives value between 0 and 1.
+                // Multiply by 100 and round.
+
+                let num = Math.floor(Math.random()*100)+1;
+
+                document.getElementById("output").innerText="Number:"+num;
+
+
+            }
+        </script>
+    </body>
+</html>
